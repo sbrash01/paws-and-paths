@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paws &amp; Paths | Find pet friendly places wherever you travel</title>
+<meta name="description" content="Search pet friendly hotels, restaurants, parks, and vets near your destination, and save the ones you want.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="wordmark" href="index.html">
+      <span class="wordmark-badge">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><ellipse cx="7" cy="8.5" rx="2.1" ry="2.8"/><ellipse cx="12" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8.5" rx="2.1" ry="2.8"/><path d="M12 11.4c3 0 5.4 2.4 5.4 4.7 0 1.9-1.6 2.9-3.3 2.9-1 0-1.5-.35-2.1-.35s-1.1.35-2.1.35c-1.7 0-3.3-1-3.3-2.9 0-2.3 2.4-4.7 5.4-4.7Z"/></svg>
+      </span>
+      Paws &amp; Paths
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav__link" href="index.html" aria-current="page">Home</a>
+      <a class="nav__link" href="mission.html">Mission</a>
+      <a class="nav__link" href="search.html">Search</a>
+      <a class="nav__link" href="favorites.html">Favorites<span class="nav__count" data-fav-count hidden>0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero with the booking-style widget -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <span class="eyebrow">Travel planning for two species</span>
+      <h1>Pet friendly, <span>everywhere you go</span></h1>
+      <p class="lede">Hotels that take dogs, patios with water bowls, parks off the highway,
+      and the clinic that is open at 2am. Search once, save what fits, travel without the phone calls.</p>
+
+      <div class="proof">
+        <div class="avatars" aria-hidden="true">
+          <span>JR</span><span>MK</span><span>AL</span><span>TP</span>
+        </div>
+        <p class="proof__text" style="margin:0;">
+          <strong>Built for pet parents on the road</strong>
+          <span class="stars" aria-hidden="true">★★★★★</span> 6 categories, 8 policy filters
+        </p>
+      </div>
+    </div>
+
+    <!-- Booking widget: pick a category, enter a destination, go -->
+    <form class="booker" action="search.html" method="get">
+      <p class="booker__title">What are you looking for?</p>
+
+      <ul class="tiles">
+        <li><a class="tile" href="search.html?category=stay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18"/><path d="M6 10V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3"/><path d="M3 21v-3"/><path d="M21 21v-3"/></svg>
+          Stay</a></li>
+        <li><a class="tile" href="search.html?category=eat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7a3 3 0 0 0 6 0V3"/><path d="M7 3v18"/><path d="M17 3c-1.7 1.4-2.5 3.4-2.5 5.5S15.3 12 17 13v8"/></svg>
+          Eat</a></li>
+        <li><a class="tile" href="search.html?category=park">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 13h4l-3 5h12l-3-5h4Z"/><path d="M12 18v3"/></svg>
+          Parks</a></li>
+        <li><a class="tile" href="search.html?category=vet">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z"/><path d="M12 10v5"/><path d="M9.5 12.5h5"/></svg>
+          Vets</a></li>
+      </ul>
+
+      <div class="field">
+        <label for="home-q">Where are you headed</label>
+        <input type="search" id="home-q" name="q" placeholder="City, address, or place name">
+      </div>
+
+      <button class="btn btn--brand btn--block" type="submit">Find places</button>
+      <p class="booker__note">Free to search. No account needed until you save.</p>
+    </form>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="band band--canvas">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">How it works</span>
+      <h2>Four steps and the trip plans itself</h2>
+      <p class="lede">From a blank map to a saved list you can travel with.</p>
+    </div>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step__icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </div>
+        <h3>Search your destination</h3>
+        <p>Enter a city or address and see every pet friendly stop in range.</p>
+      </li>
+      <li class="step">
+        <div class="step__icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16"/><path d="M7 12h10"/><path d="M10 18h4"/></svg>
+        </div>
+        <h3>Filter by real policies</h3>
+        <p>Size limits, indoor access, pet fees, off leash areas, 24 hour clinics.</p>
+      </li>
+      <li class="step">
+        <div class="step__icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3.5 15 3.5 9.4A4.4 4.4 0 0 1 12 7.3a4.4 4.4 0 0 1 8.5 2.1c0 5.6-8.5 11.1-8.5 11.1Z"/></svg>
+        </div>
+        <h3>Save what fits</h3>
+        <p>Tap the heart on anything worth a detour. It goes straight to your list.</p>
+      </li>
+      <li class="step">
+        <div class="step__icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </div>
+        <h3>Travel with the list</h3>
+        <p>Favorites stay grouped by type, with directions one tap away.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- Guarantee-style split -->
+<section class="band">
+  <div class="wrap split">
+    <div class="split__art">
+      <svg viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <circle cx="100" cy="100" r="72" fill="rgba(255,255,255,.16)"/>
+        <circle cx="100" cy="100" r="52" fill="rgba(255,255,255,.2)"/>
+        <g fill="#fff">
+          <ellipse cx="82" cy="86" rx="9" ry="12"/>
+          <ellipse cx="103" cy="78" rx="9" ry="12.5"/>
+          <ellipse cx="124" cy="86" rx="9" ry="12"/>
+          <path d="M103 99c13 0 23 10.4 23 20.3 0 8.2-6.8 12.5-14 12.5-4.3 0-6.4-1.5-9-1.5s-4.7 1.5-9 1.5c-7.2 0-14-4.3-14-12.5C80 109.4 90 99 103 99Z"/>
+        </g>
+      </svg>
+    </div>
+
+    <div>
+      <span class="eyebrow">The Paws &amp; Paths promise</span>
+      <h2>Answers you can act on, not fine print</h2>
+      <p class="lede" style="margin-bottom:2rem;">Pet friendly means nothing on its own. Here is what we show instead.</p>
+
+      <ul class="benefits">
+        <li class="benefit">
+          <span class="benefit__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.4-3 8.1-7 9.5-4-1.4-7-5.1-7-9.5V6Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div>
+            <h3>Specific policies</h3>
+            <p>Size caps, pet fees, indoor seating, and off leash areas listed as filters you can actually search on.</p>
+          </div>
+        </li>
+        <li class="benefit">
+          <span class="benefit__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div>
+            <h3>Care in every search</h3>
+            <p>Veterinary clinics appear alongside everything else, with overnight hours flagged before you need them.</p>
+          </div>
+        </li>
+        <li class="benefit">
+          <span class="benefit__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1Z"/></svg></span>
+          <div>
+            <h3>A list that is yours</h3>
+            <p>Saved places belong to your account. Nothing is ranked by who paid, nothing disappears between visits.</p>
+          </div>
+        </li>
+        <li class="benefit">
+          <span class="benefit__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <div>
+            <h3>Honest about limits</h3>
+            <p>Policies change. Every listing carries a phone number so you can confirm anything that matters.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Review rail -->
+<section class="band band--canvas">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">From the road</span>
+      <h2>Trips that came together fast</h2>
+    </div>
+  </div>
+  <div class="wrap">
+    <ul class="rail">
+      <li class="review">
+        <span class="review__tag">Stay</span>
+        <p>Found three hotels with no size limit in about a minute. Our shepherd usually rules out half the map.</p>
+        <div class="review__who"><span>DM</span> Dana M, driving to Maine</div>
+      </li>
+      <li class="review">
+        <span class="review__tag">Vet</span>
+        <p>Saved an emergency clinic before we left. Ended up needing it on day two and already had the address.</p>
+        <div class="review__who"><span>PR</span> Priya R, weekend trip</div>
+      </li>
+      <li class="review">
+        <span class="review__tag">Eat</span>
+        <p>The patio filter is the whole thing for me. No more calling ahead to ask if a dog can sit outside.</p>
+        <div class="review__who"><span>JT</span> Jordan T, road tripping</div>
+      </li>
+      <li class="review">
+        <span class="review__tag">Park</span>
+        <p>Used the off leash filter to plan stops every two hours. The drive was so much calmer for both of us.</p>
+        <div class="review__who"><span>SL</span> Sam L, cross country move</div>
+      </li>
+      <li class="review">
+        <span class="review__tag">Stay</span>
+        <p>My favorites list basically became the itinerary. I just worked down it in order.</p>
+        <div class="review__who"><span>AC</span> Alex C, first trip with a rescue</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="band band--brand">
+  <div class="wrap stats">
+    <div class="stat"><strong>6</strong><span>Kinds of stops covered</span></div>
+    <div class="stat"><strong>8</strong><span>Pet policy filters</span></div>
+    <div class="stat"><strong>1</strong><span>List that travels with you</span></div>
+  </div>
+</section>
+
+<!-- Browse by category -->
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Browse</span>
+      <h2>Start with what you need first</h2>
+    </div>
+    <ul class="link-grid">
+      <li><a href="search.html?category=stay">Pet friendly hotels</a></li>
+      <li><a href="search.html?category=eat">Patios and cafes</a></li>
+      <li><a href="search.html?category=park">Parks and dog runs</a></li>
+      <li><a href="search.html?category=vet">Veterinary clinics</a></li>
+      <li><a href="search.html?category=shop">Pet supply shops</a></li>
+      <li><a href="search.html?category=groom">Grooming</a></li>
+      <li><a href="search.html">Everything nearby</a></li>
+      <li><a href="favorites.html">Your saved places</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="band">
+  <div class="wrap">
+    <div class="cta-banner">
+      <h2>Where are you going next?</h2>
+      <p>Search a destination and start a list. It takes about a minute and it will be waiting when you leave.</p>
+      <a class="btn btn--sun" href="search.html">Search places</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="wordmark" href="index.html" style="margin-bottom:1rem;">
+          <span class="wordmark-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><ellipse cx="7" cy="8.5" rx="2.1" ry="2.8"/><ellipse cx="12" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="17" cy="8.5" rx="2.1" ry="2.8"/><path d="M12 11.4c3 0 5.4 2.4 5.4 4.7 0 1.9-1.6 2.9-3.3 2.9-1 0-1.5-.35-2.1-.35s-1.1.35-2.1.35c-1.7 0-3.3-1-3.3-2.9 0-2.3 2.4-4.7 5.4-4.7Z"/></svg>
+          </span>
+          Paws &amp; Paths
+        </a>
+        <p>Pet friendly places, wherever the road goes. A student project built this semester.</p>
+        <div class="store-badges">
+          <a class="store-badge" href="#"><small>Coming soon to</small><b>the App Store</b></a>
+          <a class="store-badge" href="#"><small>Coming soon to</small><b>Google Play</b></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="search.html?category=stay">Stay</a></li>
+          <li><a href="search.html?category=eat">Eat</a></li>
+          <li><a href="search.html?category=park">Parks</a></li>
+          <li><a href="search.html?category=vet">Vets</a></li>
+          <li><a href="search.html?category=shop">Supplies</a></li>
+          <li><a href="search.html?category=groom">Grooming</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Project</h4>
+        <ul>
+          <li><a href="mission.html">About the team</a></li>
+          <li><a href="README.md">Read me</a></li>
+          <li><a href="mission.html">How data is sourced</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-cities">
+      <h4>Popular destinations</h4>
+      <ul class="city-list">
+        <li><a href="search.html?q=Boston">Boston, MA</a></li>
+        <li><a href="search.html?q=New York">New York, NY</a></li>
+        <li><a href="search.html?q=Chicago">Chicago, IL</a></li>
+        <li><a href="search.html?q=Austin">Austin, TX</a></li>
+        <li><a href="search.html?q=Denver">Denver, CO</a></li>
+        <li><a href="search.html?q=Portland">Portland, OR</a></li>
+        <li><a href="search.html?q=Seattle">Seattle, WA</a></li>
+        <li><a href="search.html?q=San Diego">San Diego, CA</a></li>
+        <li><a href="search.html?q=Nashville">Nashville, TN</a></li>
+        <li><a href="search.html?q=Asheville">Asheville, NC</a></li>
+        <li><a href="search.html?q=Burlington">Burlington, VT</a></li>
+        <li><a href="search.html?q=Santa Fe">Santa Fe, NM</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-base">
+      <p style="margin:0;">&copy; <span data-year>2026</span> Paws &amp; Paths. A student project, not a commercial service.</p>
+      <ul>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
